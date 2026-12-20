@@ -495,7 +495,7 @@ export default memo(function PolaroidGallery({
             style={{
               position: 'relative',
               maxWidth: '90vw',
-              maxHeight: '88vh',
+              maxHeight: '88svh',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -503,7 +503,7 @@ export default memo(function PolaroidGallery({
               borderRadius: '14px',
               overflow: 'hidden',
               background: '#050c18',
-              boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)'
+              boxShadow: '0 24px 60px rgba(10, 25, 55, 0.65)'
             }}
           >
             <button

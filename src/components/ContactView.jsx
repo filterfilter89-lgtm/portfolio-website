@@ -83,7 +83,7 @@ function ContactView({ onBack }) {
   };
 
   return (
-    <div className="contact-page-wrapper contact-view" style={{ position: 'relative', zIndex: 50, opacity: 1, visibility: 'visible', pointerEvents: 'auto', minHeight: '100vh', width: '100%' }}>
+    <div className="contact-page-wrapper contact-view" style={{ position: 'relative', zIndex: 50, opacity: 1, visibility: 'visible', pointerEvents: 'auto', minHeight: '100svh', width: '100%' }}>
       {/* Back Button: Strictly back arrow only (No text labels) */}
       <button
         type="button"
@@ -138,7 +138,7 @@ function ContactView({ onBack }) {
                     onClick={handleCopyEmail}
                     aria-label="Copy email address to clipboard"
                   >
-                    {isCopied ? '&#10003; COPIED' : 'COPY EMAIL'}
+                    {isCopied ? '\u2713 COPIED' : 'COPY EMAIL'}
                   </button>
                   <a
                     href="mailto:basiljose8989@gmail.com"
@@ -257,7 +257,7 @@ function ContactView({ onBack }) {
 
                 {formStatus === 'error' && (
                   <div className="form-banner is-error" role="alert">
-                    &#9888; {errorMessage}
+                    <strong>Submission failed:</strong> {errorMessage}
                   </div>
                 )}
 
@@ -266,7 +266,7 @@ function ContactView({ onBack }) {
                   className="contact-submit-btn"
                   disabled={formStatus === 'loading'}
                 >
-                  {formStatus === 'loading' ? 'TRANSMITTING...' : 'SEND INQUIRY &#8594;'}
+                  {formStatus === 'loading' ? 'TRANSMITTING...' : 'SEND INQUIRY \u2192'}
                 </button>
               </form>
             </div>

@@ -22,34 +22,35 @@ export default class ErrorBoundary extends React.Component {
     if (this.state.hasError) {
       return (
         <div style={{
-          minHeight: '100vh',
+          minHeight: '100svh',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: '#0d0d0f',
-          color: '#f0f0f0',
+          backgroundColor: 'var(--cream, #FFF7ED)',
+          color: 'var(--blue, #285991)',
           padding: '32px',
-          fontFamily: 'system-ui, -apple-system, sans-serif',
+          fontFamily: 'var(--sans, "DM Sans", sans-serif)',
           textAlign: 'center'
         }}>
-          <h2 style={{ fontSize: '24px', marginBottom: '12px', color: '#ff6b6b' }}>
-            Portfolio View Recovery
+          <h2 style={{ fontSize: '24px', marginBottom: '12px', color: 'var(--blue-dark, #174276)', fontWeight: 700 }}>
+            Action Required: Portfolio View Recovery
           </h2>
-          <p style={{ maxWidth: '480px', color: '#a0a0aa', marginBottom: '24px', lineHeight: 1.5 }}>
-            A component encountered an issue during display. Click below to refresh the experience.
+          <p style={{ maxWidth: '480px', color: 'rgba(40, 89, 145, 0.85)', marginBottom: '24px', lineHeight: 1.5, fontWeight: 500 }}>
+            A component encountered an unexpected interruption. Reload to restore the portfolio immediately.
           </p>
           <button
             onClick={this.handleReload}
             style={{
               padding: '10px 22px',
-              backgroundColor: '#ff4d4d',
-              color: '#ffffff',
-              border: 'none',
-              borderRadius: '6px',
+              backgroundColor: 'var(--blue, #285991)',
+              color: 'var(--cream, #FFF7ED)',
+              border: '2px solid var(--blue-dark, #174276)',
+              borderRadius: '10px',
               fontWeight: 600,
+              whiteSpace: 'nowrap',
               cursor: 'pointer',
-              boxShadow: '0 4px 14px rgba(255, 77, 77, 0.4)'
+              boxShadow: '0 6px 18px rgba(10, 25, 55, 0.22)'
             }}
           >
             Reload Portfolio

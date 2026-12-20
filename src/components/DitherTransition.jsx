@@ -384,7 +384,7 @@ export default function DitherTransition({
         position: 'fixed',
         inset: 0,
         width: '100vw',
-        height: '100vh',
+        height: '100svh',
         pointerEvents: 'none',
         zIndex: zIndex,
         display: 'block'

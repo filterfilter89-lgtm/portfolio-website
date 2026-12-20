@@ -396,12 +396,14 @@ const DraggablePostcard = memo(function DraggablePostcard({
           width: '100%',
           height: '100%',
           transformStyle: 'preserve-3d',
+          isolation: 'isolate',
+          willChange: 'transform',
           borderRadius: isExpanded ? '6px' : '4px',
           boxShadow: isExpanded
-            ? '0 24px 50px rgba(0, 8, 26, 0.6), 0 8px 20px rgba(0, 0, 0, 0.35)'
+            ? '0 24px 50px rgba(10, 25, 55, 0.6), 0 8px 20px rgba(10, 25, 55, 0.35)'
             : isDragging
-            ? '0 18px 36px rgba(0, 10, 35, 0.4)'
-            : '0 12px 24px rgba(0, 12, 32, 0.3), 0 4px 10px rgba(0, 0, 0, 0.18)'
+            ? '0 18px 36px rgba(10, 25, 55, 0.4)'
+            : '0 12px 24px rgba(10, 25, 55, 0.3), 0 4px 10px rgba(10, 25, 55, 0.18)'
         }}
       >
         {/* Front Face: Postcard Artwork */}
