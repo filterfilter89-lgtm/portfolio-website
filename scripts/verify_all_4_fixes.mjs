@@ -52,7 +52,8 @@ async function run() {
   // Click CONTACT
   const contactLink = await page.waitForSelector('.nav-morph-link:has-text("CONTACT")');
   await contactLink.click();
-  await page.waitForTimeout(1200);
+  await page.waitForSelector('.contact-card', { timeout: 6000 });
+  await page.waitForTimeout(400);
 
   const contactMetrics = await page.evaluate(() => {
     const contactView = document.querySelector('.contact-view');
